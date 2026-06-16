@@ -1,0 +1,16 @@
+
+
+Total Customers: 7032
+Churn Rate: 26.58%
+Monthly Revenue Lost: $139,130.85
+
+Key Findings:
+
+1. Month-to-Month customers churn at 42.71%
+2. Two-Year customers churn at only 2.85%
+3. Electronic Check users churn at 45.29%
+4. Fiber Optic customers churn at 41.89%
+5. First-year customers churn at 47.68%
+6. Customer support issues are the #1 churn reason
+7. Competitor offerings drive significant customer loss
+8. Long-term customers generate the highest CLTV ($4,898)
